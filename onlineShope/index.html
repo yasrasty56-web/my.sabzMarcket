@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سبزمارکت | فروشگاه آنلاین</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<script>
+
+
+function openAbout(){
+
+document.getElementById("aboutModal").style.display="flex";
+
+}
+
+
+
+function closeAbout(){
+
+document.getElementById("aboutModal").style.display="none";
+
+}
+
+
+
+function openContact(){
+
+document.getElementById("contactModal").style.display="flex";
+
+}
+
+
+
+function closeContact(){
+
+document.getElementById("contactModal").style.display="none";
+
+}
+
+
+</script>
+
+<body>
+
+
+<header>
+
+    <div class="logo">
+        🌿 سبزمارکت
+    </div>
+
+<nav>
+
+<a href="#home">
+خانه
+</a>
+
+
+<div class="dropdown">
+
+<a href="#">
+محصولات ▾
+</a>
+
+
+<div class="dropdown-menu">
+
+
+<a href="#popular">
+🧢 محصولات پرفروش
+</a>
+
+
+<a href="#all-products">
+🎩 همه محصولات
+</a>
+
+
+</div>
+
+
+</div>
+
+
+<a href="#" onclick="openAbout()">
+درباره ما
+</a>
+
+<a href="#" onclick="openContact()">
+تماس
+</a>
+
+</nav>
+    
+
+    <a href="admin-login.html" class="admin-btn">
+       ⚙️ مدیریت
+    </a>
+
+    <a href="cart.html" class="cart">
+        🛒 سبد خرید
+    <span id="cart-count">0</span>
+    </a>
+        
+
+</header>
+
+
+
+<section class="hero" id="home">
+
+
+<div class="hero-content">
+
+
+<h1>
+خرید آسان، سریع و مطمئن
+</h1>
+
+
+<p>
+بهترین محصولات با کیفیت عالی،
+قیمت مناسب و ارسال سریع
+</p>
+
+
+<a href="#popular" class="hero-btn">
+مشاهده محصولات
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<section class="products" id="popular">
+
+    <h2>
+        محصولات محبوب
+    </h2>
+
+
+    <div class="product-box" id="popularProducts">
+
+
+       
+            
+        </div>
+
+
+    
+
+
+</section>
+
+
+
+<div id="aboutModal" class="modal">
+
+
+<div class="modal-box">
+
+
+<span onclick="closeAbout()" class="close">
+×
+
+</span>
+
+
+<h2>
+
+🌿 درباره سبزمارکت
+</h2>
+
+
+<p>
+سبزمارکت فروشگاهی برای خرید آسان و مطمئن است.
+ما تلاش می‌کنیم بهترین محصولات را با کیفیت مناسب ارائه کنیم.
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div id="contactModal" class="modal">
+
+
+<div class="modal-box">
+
+
+<span onclick="closeContact()" class="close">
+×
+</span>
+
+
+<h2>
+📞 تماس با ما
+</h2>
+
+
+<p>
+شماره تماس:
+<br>
+0912xxxxxxx
+</p>
+
+
+<p>
+ایمیل:
+<br>
+info@sabzmarket.com
+</p>
+
+
+</div>
+
+
+</div>
+<section class="products" id="all-products">
+
+
+<h2>
+🎩 تمامی کلاه‌ها
+</h2>
+
+
+<div class="product-box" id="allProducts">
+
+
+</div>
+
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 سبزمارکت - تمام حقوق محفوظ است
+    </p>
+
+</footer>
+<script src="js/script.js"></script>
+<script src="js/products.js"></script>
+
+</body>
+
+</html>

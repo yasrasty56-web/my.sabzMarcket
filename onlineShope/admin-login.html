@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<title>ورود مدیریت</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<h1 style="text-align:center">
+ورود مدیریت
+</h1>
+
+
+<div class="payment-box">
+
+
+<input 
+type="password" 
+id="password"
+placeholder="رمز مدیریت">
+
+
+<button onclick="login()">
+ورود
+</button>
+
+
+</div>
+
+
+
+<script>
+
+function login(){
+
+let pass =
+document.getElementById("password").value;
+
+
+if(pass === "123456"){
+
+window.location.href="admin.html";
+
+}else{
+
+alert("رمز اشتباه است");
+
+}
+
+}
+
+</script>
+
+
+</body>
+</html>

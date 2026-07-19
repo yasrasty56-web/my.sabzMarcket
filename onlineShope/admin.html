@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>مدیریت محصولات</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<h1 style="text-align:center">
+افزودن محصول جدید
+</h1>
+<a href="index.html" class="home-btn">
+    🏠 بازگشت به فروشگاه
+</a>
+
+
+<div class="payment-box">
+
+
+<input id="name" placeholder="نام محصول">
+
+
+<input id="price" placeholder="قیمت">
+
+
+<input 
+type="file"
+id="image"
+accept="image/*">
+
+
+<input id="stock" placeholder="تعداد موجودی">
+
+<label>
+<input type="checkbox" id="popular">
+ نمایش در محصولات محبوب
+</label>
+
+<button onclick="addProduct()">
+اضافه کردن محصول
+</button>
+<hr>
+
+<h2 style="text-align:center">
+لیست محصولات
+</h2>
+
+<div id="adminProducts" class="admin-products">
+
+</div>
+
+
+</div>
+
+
+<script src="js/admin.js"></script>
+
+
+</body>
+
+</html>
